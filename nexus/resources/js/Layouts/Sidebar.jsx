@@ -10,7 +10,8 @@ import {
   HelpCircle,
   Menu,
   X,
-  Video
+  Video,
+  CreditCard 
 } from 'lucide-react';
 import { usePage,Link } from '@inertiajs/react';
 
@@ -24,6 +25,7 @@ export default function Sidebar({isMenuOpen,setIsMenuOpen,toggleMenu}) {
     { name: 'Find Investors', link:route('FindInvestor'), icon: <DollarSign className="w-5 h-5" />, active: route().current('FindInvestor') },
     { name: 'Call & Chats', link:route('video.get'), icon: <Video className="w-5 h-5" />, active: route().current('video.get') },
     { name: 'Documents', link:route("documents.get"), icon: <FileText className="w-5 h-5" />, active: route().current('documents.get') },
+    { name: 'Payment', link:route("payment.get"), icon: <CreditCard  className="w-5 h-5" />, active: route().current('payment.get') },
   ];
 
   const settingsItems = [
